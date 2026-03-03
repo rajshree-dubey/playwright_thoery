@@ -1,0 +1,11 @@
+<suite name="ParallelSuite" parallel="methods" thread-count="3">
+    <test name="AllTests">
+        <classes>
+            <class name = "tests.theoryDay3.MeasureRealExecutionTime"/>
+            <class name = "tests.theoryDay3.MeasureRealExecutionTime"/>
+            <class name = "tests.theoryDay3.MeasureRealExecutionTime"/>
+            <class name = "tests.theoryDay3.MeasureRealExecutionTime"/>
+
+        </classes>
+    </test>
+</suite>

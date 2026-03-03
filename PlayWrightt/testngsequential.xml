@@ -1,0 +1,7 @@
+<suite name="SequentialSuite">
+    <test name = "AllTests">
+        <classes>
+            <class name = "tests.theoryDay3.MeasureRealExecutionTime"/>
+        </classes>
+    </test>
+</suite>

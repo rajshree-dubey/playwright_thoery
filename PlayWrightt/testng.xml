@@ -1,0 +1,9 @@
+<suite name="ParallelSuite" parallel="classes" thread-count="3">
+    <test name = "ParallelTest">   <!-- <- name attribute is mandatory -->
+    <classes>
+        <class name = "testngbasics.parallelRun.Test1" />
+        <class name = "testngbasics.parallelRun.Test2" />
+        <class name = "testngbasics.parallelRun.Test3" />
+    </classes>
+    </test>
+</suite>
